@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <h1>Alhassane Samassekou</h1>
+  <h1>STEPHEN KARIUKI</h1>
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=900&color=31D7FF&center=true&vCenter=true&width=720&lines=Full-Stack+AI+Engineer;Founder+of+ship-safe;Securing+the+AI-agent+lifecycle;Building+local-first%2C+open-source+security+tools" alt="Animated introduction" />
   </a>
